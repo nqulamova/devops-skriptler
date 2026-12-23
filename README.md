@@ -1,1 +1,1 @@
-Merge branch 'disk'
+# Şirkətin DevOps alətləri
