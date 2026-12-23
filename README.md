@@ -1,1 +1,1 @@
-Merge branch 'disk'
+# Server yoxlama skriptləri
